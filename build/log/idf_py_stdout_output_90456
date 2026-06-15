@@ -1,0 +1,343 @@
+Command: /home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/arthur/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/arthur/2025.2/instrumentação/ir_air/build/ir_air.elf /home/arthur/2025.2/instrumentação/ir_air/build/bootloader/bootloader.elf -m '/home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/arthur/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.0-dev-2873-g51d5e8fd08 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Jan 20 2026 15:39:34[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0aaf8h ( 43768) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=0001ab20 vaddr=3ffb0000 size=02628h (  9768) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=0001d150 vaddr=40080000 size=02ec8h ( 11976) load[0m
+[0;32mI (114) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=13c14h ( 80916) map[0m
+[0;32mI (146) esp_image: segment 4: paddr=00033c3c vaddr=40082ec8 size=08244h ( 33348) load[0m
+[0;32mI (159) esp_image: segment 5: paddr=0003be88 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (165) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (165) boot: Disabling RNG early entropy source...[0m
+[0;32mI (178) cpu_start: Multicore app[0m
+[0;32mI (186) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (186) cpu_start: Pro cpu start user code[0m
+[0;32mI (186) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (188) app_init: Application information:[0m
+[0;32mI (192) app_init: Project name:     ir_air[0m
+[0;32mI (196) app_init: App version:      e1d4b95-dirty[0m
+[0;32mI (200) app_init: Compile time:     Jan 20 2026 15:57:28[0m
+[0;32mI (205) app_init: ELF file SHA256:  dd8136616...[0m
+[0;32mI (209) app_init: ESP-IDF:          v6.0-dev-2873-g51d5e8fd08[0m
+[0;32mI (215) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (219) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (223) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (227) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (233) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (238) heap_init: At 3FFB6F20 len 000290E0 (164 KiB): DRAM[0m
+[0;32mI (243) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (249) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (254) heap_init: At 4008B10C len 00014EF4 (83 KiB): IRAM[0m
+[0;32mI (261) spi_flash: detected chip: generic[0m
+[0;32mI (263) spi_flash: flash io: dio[0m
+[0;33mW (266) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (279) main_task: Started on CPU0[0m
+[0;32mI (289) main_task: Calling app_main()[0m
+[0;32mI (289) IR_RX_RTOS: Task processamento pronta.[0m
+[0;32mI (289) IR_RX_RTOS: 1) Aperte POWER para APRENDER (salvar).[0m
+[0;32mI (289) IR_RX_RTOS: 2) Aperte POWER novamente para DETECTAR (comparar).[0m
+[0;32mI (299) IR_RX_RTOS: Captura iniciada. Canal RMT habilitado. Aguardando IR...[0m
+[0;32mI (299) IR_RX_RTOS: Pronto. Aponte o controle para o receptor e aperte POWER.[0m
+[0;32mI (309) main_task: Returned from app_main()[0m
+[0;32mI (6439) IR_RX_RTOS: Frame recebido (27 símbolos)[0m
+
+=== IR FRAME ===
+symbols_total=27  (mostrando 27)
+[000] L0=0 D0=478  L1=1 D1=14128
+[001] L0=0 D0=592  L1=1 D1=10190
+[002] L0=0 D0=763  L1=1 D1=3427
+[003] L0=0 D0=1596  L1=1 D1=5388
+[004] L0=0 D0=696  L1=1 D1=136
+[005] L0=0 D0=1111  L1=1 D1=405
+[006] L0=0 D0=7162  L1=1 D1=975
+[007] L0=0 D0=1009  L1=1 D1=839
+[008] L0=0 D0=454  L1=1 D1=171
+[009] L0=0 D0=237  L1=1 D1=176
+[010] L0=0 D0=2373  L1=1 D1=467
+[011] L0=0 D0=482  L1=1 D1=578
+[012] L0=0 D0=4963  L1=1 D1=552
+[013] L0=0 D0=801  L1=1 D1=993
+[014] L0=0 D0=25237  L1=1 D1=394
+[015] L0=0 D0=734  L1=1 D1=623
+[016] L0=0 D0=7905  L1=1 D1=1849
+[017] L0=0 D0=4425  L1=1 D1=138
+[018] L0=0 D0=746  L1=1 D1=4960
+[019] L0=0 D0=241  L1=1 D1=1626
+[020] L0=0 D0=326  L1=1 D1=2792
+[021] L0=0 D0=1739  L1=1 D1=430
+[022] L0=0 D0=801  L1=1 D1=5030
+[023] L0=0 D0=4692  L1=1 D1=457
+[024] L0=0 D0=337  L1=1 D1=4895
+[025] L0=0 D0=694  L1=1 D1=981
+[026] L0=0 D0=539  L1=1 D1=0
+=== END FRAME ===
+[0;33mW (6509) IR_RX_RTOS: POWER aprendido. Agora aperte POWER novamente para reconhecer.[0m
+
+===== POWER EXPORT (COPIAR/COLAR) =====
+#define POWER_NUM_SYMBOLS 27
+static const rmt_symbol_word_t POWER_SIG[27] = {
+  { .level0=0, .duration0=478, .level1=1, .duration1=14128 },
+  { .level0=0, .duration0=592, .level1=1, .duration1=10190 },
+  { .level0=0, .duration0=763, .level1=1, .duration1=3427 },
+  { .level0=0, .duration0=1596, .level1=1, .duration1=5388 },
+  { .level0=0, .duration0=696, .level1=1, .duration1=136 },
+  { .level0=0, .duration0=1111, .level1=1, .duration1=405 },
+  { .level0=0, .duration0=7162, .level1=1, .duration1=975 },
+  { .level0=0, .duration0=1009, .level1=1, .duration1=839 },
+  { .level0=0, .duration0=454, .level1=1, .duration1=171 },
+  { .level0=0, .duration0=237, .level1=1, .duration1=176 },
+  { .level0=0, .duration0=2373, .level1=1, .duration1=467 },
+  { .level0=0, .duration0=482, .level1=1, .duration1=578 },
+  { .level0=0, .duration0=4963, .level1=1, .duration1=552 },
+  { .level0=0, .duration0=801, .level1=1, .duration1=993 },
+  { .level0=0, .duration0=25237, .level1=1, .duration1=394 },
+  { .level0=0, .duration0=734, .level1=1, .duration1=623 },
+  { .level0=0, .duration0=7905, .level1=1, .duration1=1849 },
+  { .level0=0, .duration0=4425, .level1=1, .duration1=138 },
+  { .level0=0, .duration0=746, .level1=1, .duration1=4960 },
+  { .level0=0, .duration0=241, .level1=1, .duration1=1626 },
+  { .level0=0, .duration0=326, .level1=1, .duration1=2792 },
+  { .level0=0, .duration0=1739, .level1=1, .duration1=430 },
+  { .level0=0, .duration0=801, .level1=1, .duration1=5030 },
+  { .level0=0, .duration0=4692, .level1=1, .duration1=457 },
+  { .level0=0, .duration0=337, .level1=1, .duration1=4895 },
+  { .level0=0, .duration0=694, .level1=1, .duration1=981 },
+  { .level0=0, .duration0=539, .level1=1, .duration1=0 },
+};
+===== END POWER EXPORT =====
+
+[0;32mI (12959) IR_RX_RTOS: Frame recebido (100 símbolos)[0m
+
+=== IR FRAME ===
+symbols_total=100  (mostrando 100)
+[000] L0=0 D0=4367  L1=1 D1=4419
+[001] L0=0 D0=508  L1=1 D1=1671
+[002] L0=0 D0=488  L1=1 D1=612
+[003] L0=0 D0=481  L1=1 D1=1694
+[004] L0=0 D0=483  L1=1 D1=1694
+[005] L0=0 D0=485  L1=1 D1=591
+[006] L0=0 D0=478  L1=1 D1=597
+[007] L0=0 D0=483  L1=1 D1=1667
+[008] L0=0 D0=476  L1=1 D1=626
+[009] L0=0 D0=476  L1=1 D1=600
+[010] L0=0 D0=448  L1=1 D1=1728
+[011] L0=0 D0=481  L1=1 D1=595
+[012] L0=0 D0=454  L1=1 D1=622
+[013] L0=0 D0=482  L1=1 D1=1673
+[014] L0=0 D0=509  L1=1 D1=1691
+[015] L0=0 D0=482  L1=1 D1=593
+[016] L0=0 D0=479  L1=1 D1=1697
+[017] L0=0 D0=479  L1=1 D1=598
+[018] L0=0 D0=485  L1=1 D1=1691
+[019] L0=0 D0=484  L1=1 D1=1667
+[020] L0=0 D0=509  L1=1 D1=1670
+[021] L0=0 D0=479  L1=1 D1=1693
+[022] L0=0 D0=478  L1=1 D1=627
+[023] L0=0 D0=486  L1=1 D1=1662
+[024] L0=0 D0=511  L1=1 D1=1693
+[025] L0=0 D0=482  L1=1 D1=1671
+[026] L0=0 D0=478  L1=1 D1=621
+[027] L0=0 D0=483  L1=1 D1=592
+[028] L0=0 D0=483  L1=1 D1=593
+[029] L0=0 D0=482  L1=1 D1=593
+[030] L0=0 D0=453  L1=1 D1=1723
+[031] L0=0 D0=453  L1=1 D1=624
+[032] L0=0 D0=480  L1=1 D1=595
+[033] L0=0 D0=447  L1=1 D1=1729
+[034] L0=0 D0=455  L1=1 D1=1723
+[035] L0=0 D0=455  L1=1 D1=1694
+[036] L0=0 D0=509  L1=1 D1=595
+[037] L0=0 D0=482  L1=1 D1=593
+[038] L0=0 D0=451  L1=1 D1=625
+[039] L0=0 D0=481  L1=1 D1=594
+[040] L0=0 D0=482  L1=1 D1=593
+[041] L0=0 D0=479  L1=1 D1=596
+[042] L0=0 D0=459  L1=1 D1=617
+[043] L0=0 D0=454  L1=1 D1=621
+[044] L0=0 D0=484  L1=1 D1=1692
+[045] L0=0 D0=485  L1=1 D1=1666
+[046] L0=0 D0=505  L1=1 D1=1671
+[047] L0=0 D0=506  L1=1 D1=1671
+[048] L0=0 D0=506  L1=1 D1=1674
+[049] L0=0 D0=480  L1=1 D1=5260
+[050] L0=0 D0=4391  L1=1 D1=4419
+[051] L0=0 D0=477  L1=1 D1=1704
+[052] L0=0 D0=504  L1=1 D1=594
+[053] L0=0 D0=453  L1=1 D1=1697
+[054] L0=0 D0=510  L1=1 D1=1671
+[055] L0=0 D0=505  L1=1 D1=593
+[056] L0=0 D0=454  L1=1 D1=622
+[057] L0=0 D0=454  L1=1 D1=1722
+[058] L0=0 D0=455  L1=1 D1=620
+[059] L0=0 D0=484  L1=1 D1=591
+[060] L0=0 D0=451  L1=1 D1=1704
+[061] L0=0 D0=502  L1=1 D1=594
+[062] L0=0 D0=454  L1=1 D1=623
+[063] L0=0 D0=481  L1=1 D1=1668
+[064] L0=0 D0=510  L1=1 D1=1669
+[065] L0=0 D0=507  L1=1 D1=593
+[066] L0=0 D0=481  L1=1 D1=1670
+[067] L0=0 D0=479  L1=1 D1=622
+[068] L0=0 D0=452  L1=1 D1=1700
+[069] L0=0 D0=478  L1=1 D1=1698
+[070] L0=0 D0=506  L1=1 D1=1671
+[071] L0=0 D0=505  L1=1 D1=1672
+[072] L0=0 D0=480  L1=1 D1=622
+[073] L0=0 D0=480  L1=1 D1=1669
+[074] L0=0 D0=480  L1=1 D1=1701
+[075] L0=0 D0=476  L1=1 D1=1701
+[076] L0=0 D0=478  L1=1 D1=620
+[077] L0=0 D0=453  L1=1 D1=622
+[078] L0=0 D0=480  L1=1 D1=595
+[079] L0=0 D0=452  L1=1 D1=623
+[080] L0=0 D0=452  L1=1 D1=1702
+[081] L0=0 D0=503  L1=1 D1=596
+[082] L0=0 D0=479  L1=1 D1=596
+[083] L0=0 D0=453  L1=1 D1=1697
+[084] L0=0 D0=507  L1=1 D1=1671
+[085] L0=0 D0=478  L1=1 D1=1698
+[086] L0=0 D0=506  L1=1 D1=595
+[087] L0=0 D0=455  L1=1 D1=621
+[088] L0=0 D0=455  L1=1 D1=620
+[089] L0=0 D0=484  L1=1 D1=591
+[090] L0=0 D0=453  L1=1 D1=623
+[091] L0=0 D0=483  L1=1 D1=592
+[092] L0=0 D0=481  L1=1 D1=594
+[093] L0=0 D0=482  L1=1 D1=594
+[094] L0=0 D0=452  L1=1 D1=1699
+[095] L0=0 D0=509  L1=1 D1=1667
+[096] L0=0 D0=506  L1=1 D1=1670
+[097] L0=0 D0=509  L1=1 D1=1669
+[098] L0=0 D0=479  L1=1 D1=1696
+[099] L0=0 D0=478  L1=1 D1=0
+=== END FRAME ===
+[0;32mI (13239) IR_RX_RTOS: Frame não corresponde ao POWER salvo.[0m
+[0;32mI (89959) IR_RX_RTOS: Frame recebido (100 símbolos)[0m
+
+=== IR FRAME ===
+symbols_total=100  (mostrando 100)
+[000] L0=0 D0=4372  L1=1 D1=4414
+[001] L0=0 D0=518  L1=1 D1=1685
+[002] L0=0 D0=491  L1=1 D1=584
+[003] L0=0 D0=493  L1=1 D1=1683
+[004] L0=0 D0=493  L1=1 D1=1685
+[005] L0=0 D0=491  L1=1 D1=584
+[006] L0=0 D0=491  L1=1 D1=583
+[007] L0=0 D0=493  L1=1 D1=1685
+[008] L0=0 D0=491  L1=1 D1=583
+[009] L0=0 D0=492  L1=1 D1=583
+[010] L0=0 D0=492  L1=1 D1=1685
+[011] L0=0 D0=491  L1=1 D1=584
+[012] L0=0 D0=493  L1=1 D1=582
+[013] L0=0 D0=492  L1=1 D1=1686
+[014] L0=0 D0=491  L1=1 D1=1686
+[015] L0=0 D0=492  L1=1 D1=583
+[016] L0=0 D0=492  L1=1 D1=1684
+[017] L0=0 D0=492  L1=1 D1=584
+[018] L0=0 D0=492  L1=1 D1=583
+[019] L0=0 D0=492  L1=1 D1=1685
+[020] L0=0 D0=492  L1=1 D1=1685
+[021] L0=0 D0=490  L1=1 D1=1686
+[022] L0=0 D0=493  L1=1 D1=1683
+[023] L0=0 D0=491  L1=1 D1=1686
+[024] L0=0 D0=492  L1=1 D1=1684
+[025] L0=0 D0=492  L1=1 D1=1685
+[026] L0=0 D0=492  L1=1 D1=1685
+[027] L0=0 D0=493  L1=1 D1=583
+[028] L0=0 D0=492  L1=1 D1=583
+[029] L0=0 D0=492  L1=1 D1=583
+[030] L0=0 D0=493  L1=1 D1=583
+[031] L0=0 D0=493  L1=1 D1=583
+[032] L0=0 D0=491  L1=1 D1=583
+[033] L0=0 D0=493  L1=1 D1=1684
+[034] L0=0 D0=492  L1=1 D1=584
+[035] L0=0 D0=492  L1=1 D1=1684
+[036] L0=0 D0=494  L1=1 D1=581
+[037] L0=0 D0=492  L1=1 D1=585
+[038] L0=0 D0=491  L1=1 D1=584
+[039] L0=0 D0=491  L1=1 D1=584
+[040] L0=0 D0=493  L1=1 D1=583
+[041] L0=0 D0=491  L1=1 D1=584
+[042] L0=0 D0=490  L1=1 D1=1686
+[043] L0=0 D0=492  L1=1 D1=583
+[044] L0=0 D0=491  L1=1 D1=1685
+[045] L0=0 D0=493  L1=1 D1=1684
+[046] L0=0 D0=492  L1=1 D1=1686
+[047] L0=0 D0=491  L1=1 D1=1685
+[048] L0=0 D0=494  L1=1 D1=1685
+[049] L0=0 D0=492  L1=1 D1=5223
+[050] L0=0 D0=4401  L1=1 D1=4413
+[051] L0=0 D0=516  L1=1 D1=1686
+[052] L0=0 D0=491  L1=1 D1=584
+[053] L0=0 D0=491  L1=1 D1=1686
+[054] L0=0 D0=490  L1=1 D1=1686
+[055] L0=0 D0=491  L1=1 D1=585
+[056] L0=0 D0=491  L1=1 D1=585
+[057] L0=0 D0=490  L1=1 D1=1685
+[058] L0=0 D0=493  L1=1 D1=583
+[059] L0=0 D0=492  L1=1 D1=583
+[060] L0=0 D0=491  L1=1 D1=1686
+[061] L0=0 D0=491  L1=1 D1=584
+[062] L0=0 D0=491  L1=1 D1=584
+[063] L0=0 D0=491  L1=1 D1=1686
+[064] L0=0 D0=491  L1=1 D1=1686
+[065] L0=0 D0=490  L1=1 D1=585
+[066] L0=0 D0=492  L1=1 D1=1685
+[067] L0=0 D0=492  L1=1 D1=583
+[068] L0=0 D0=491  L1=1 D1=585
+[069] L0=0 D0=491  L1=1 D1=1685
+[070] L0=0 D0=490  L1=1 D1=1687
+[071] L0=0 D0=491  L1=1 D1=1685
+[072] L0=0 D0=492  L1=1 D1=1685
+[073] L0=0 D0=490  L1=1 D1=1688
+[074] L0=0 D0=490  L1=1 D1=1686
+[075] L0=0 D0=492  L1=1 D1=1685
+[076] L0=0 D0=492  L1=1 D1=1685
+[077] L0=0 D0=492  L1=1 D1=583
+[078] L0=0 D0=491  L1=1 D1=584
+[079] L0=0 D0=491  L1=1 D1=585
+[080] L0=0 D0=491  L1=1 D1=584
+[081] L0=0 D0=492  L1=1 D1=583
+[082] L0=0 D0=490  L1=1 D1=586
+[083] L0=0 D0=492  L1=1 D1=1685
+[084] L0=0 D0=491  L1=1 D1=583
+[085] L0=0 D0=493  L1=1 D1=1685
+[086] L0=0 D0=492  L1=1 D1=582
+[087] L0=0 D0=492  L1=1 D1=584
+[088] L0=0 D0=492  L1=1 D1=584
+[089] L0=0 D0=490  L1=1 D1=586
+[090] L0=0 D0=490  L1=1 D1=583
+[091] L0=0 D0=492  L1=1 D1=584
+[092] L0=0 D0=492  L1=1 D1=1685
+[093] L0=0 D0=490  L1=1 D1=585
+[094] L0=0 D0=491  L1=1 D1=1685
+[095] L0=0 D0=491  L1=1 D1=1686
+[096] L0=0 D0=490  L1=1 D1=1688
+[097] L0=0 D0=490  L1=1 D1=1686
+[098] L0=0 D0=491  L1=1 D1=1686
+[099] L0=0 D0=492  L1=1 D1=0
+=== END FRAME ===
+[0;32mI (90239) IR_RX_RTOS: Frame não corresponde ao POWER salvo.[0m

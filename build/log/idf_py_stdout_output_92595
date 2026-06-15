@@ -1,0 +1,473 @@
+Command: /home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/arthur/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/arthur/2025.2/instrumentação/ir_air/build/ir_air.elf /home/arthur/2025.2/instrumentação/ir_air/build/bootloader/bootloader.elf -m '/home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/arthur/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.0-dev-2873-g51d5e8fd08 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Jan 20 2026 15:39:34[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a620h ( 42528) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=0001a648 vaddr=3ffb0000 size=02678h (  9848) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=0001ccc8 vaddr=40080000 size=03350h ( 13136) load[0m
+[0;32mI (115) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=12da8h ( 77224) map[0m
+[0;32mI (144) esp_image: segment 4: paddr=00032dd0 vaddr=40083350 size=08224h ( 33316) load[0m
+[0;32mI (158) esp_image: segment 5: paddr=0003affc vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (164) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (164) boot: Disabling RNG early entropy source...[0m
+[0;32mI (176) cpu_start: Multicore app[0m
+[0;32mI (184) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (184) cpu_start: Pro cpu start user code[0m
+[0;32mI (184) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (186) app_init: Application information:[0m
+[0;32mI (190) app_init: Project name:     ir_air[0m
+[0;32mI (194) app_init: App version:      e1d4b95-dirty[0m
+[0;32mI (198) app_init: Compile time:     Jan 20 2026 15:57:28[0m
+[0;32mI (203) app_init: ELF file SHA256:  67b23fd0b...[0m
+[0;32mI (207) app_init: ESP-IDF:          v6.0-dev-2873-g51d5e8fd08[0m
+[0;32mI (213) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (217) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (221) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (225) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (231) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (236) heap_init: At 3FFB2F60 len 0002D0A0 (180 KiB): DRAM[0m
+[0;32mI (241) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (247) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (252) heap_init: At 4008B574 len 00014A8C (82 KiB): IRAM[0m
+[0;32mI (259) spi_flash: detected chip: generic[0m
+[0;32mI (261) spi_flash: flash io: dio[0m
+[0;33mW (264) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (277) main_task: Started on CPU0[0m
+[0;32mI (287) main_task: Calling app_main()[0m
+[0;32mI (287) IR_TX_AIR: TX pronto: GPIO=18 carrier=38000Hz duty=33%[0m
+[0;33mW (287) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (287) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (8507) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (8507) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (16727) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (16727) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (24947) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (24947) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (33167) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (33167) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (41387) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (41387) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (49607) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (49607) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (57827) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (57827) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (66047) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (66047) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (74267) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (74267) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (82487) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (82487) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (90707) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (90707) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (98927) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (98927) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (107147) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (107147) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (115367) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (115367) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (123587) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (123587) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (131807) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (131807) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (140027) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (140027) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (148247) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (148247) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (156467) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (156467) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (164687) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (164687) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (172907) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (172907) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (181127) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (181127) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (189347) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (189347) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (197567) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (197567) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (205787) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (205787) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (214007) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (214007) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (222227) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (222227) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (230447) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (230447) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (238667) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (238667) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (246887) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (246887) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (255107) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (255107) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (263327) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (263327) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (271547) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (271547) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (279767) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (279767) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (287987) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (287987) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (296207) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (296207) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (304427) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (304427) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (312647) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (312647) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (320867) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (320867) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (329087) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (329087) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (337307) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (337307) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (345527) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (345527) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (353747) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (353747) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (361967) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (361967) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (370187) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (370187) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (378407) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (378407) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (386627) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (386627) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (394847) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (394847) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (403067) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (403067) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (411287) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (411287) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (419507) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (419507) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (427727) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (427727) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (435947) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (435947) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (444167) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (444167) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (452387) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (452387) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (460607) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (460607) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (468827) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (468827) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (477047) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (477047) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (485267) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (485267) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (493487) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (493487) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (501707) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (501707) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (509927) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (509927) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (518147) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (518147) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (526367) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (526367) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (534587) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (534587) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (542807) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (542807) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (551027) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (551027) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (559247) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (559247) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (567467) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (567467) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (575687) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (575687) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (583907) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (583907) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (592127) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (592127) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (600347) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (600347) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (608567) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (608567) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (616787) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (616787) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (625007) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (625007) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (633227) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (633227) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (641447) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (641447) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (649667) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (649667) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (657887) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (657887) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (666107) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (666107) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (674327) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (674327) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (682547) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (682547) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (690767) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (690767) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (698987) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (698987) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (707207) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (707207) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (715427) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (715427) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (723647) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (723647) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (731867) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (731867) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (740087) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (740087) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (748307) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (748307) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (756527) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (756527) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (764747) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (764747) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (772967) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (772967) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (781187) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (781187) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (789407) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (789407) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (797627) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (797627) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (805847) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (805847) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (814067) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (814067) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (822287) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (822287) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (830507) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (830507) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (838727) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (838727) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (846947) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (846947) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (855167) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (855167) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (863387) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (863387) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (871607) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (871607) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (879827) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (879827) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (888047) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (888047) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (896267) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (896267) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (904487) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (904487) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (912707) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (912707) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (920927) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (920927) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (929147) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (929147) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (937367) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (937367) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (945587) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (945587) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (953807) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (953807) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (962027) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (962027) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (970247) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (970247) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (978467) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (978467) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (986687) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (986687) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (994907) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (994907) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1003127) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1003127) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1011347) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1011347) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1019567) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1019567) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1027787) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1027787) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1036007) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1036007) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1044227) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1044227) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1052447) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1052447) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1060667) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1060667) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1068887) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1068887) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1077107) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1077107) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1085327) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1085327) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1093547) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1093547) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1101767) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1101767) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1109987) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1109987) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1118207) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1118207) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1126427) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1126427) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1134647) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1134647) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1142867) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1142867) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1151087) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1151087) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1159307) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1159307) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1167527) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1167527) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1175747) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1175747) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1183967) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1183967) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1192187) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1192187) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1200407) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1200407) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1208627) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1208627) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1216847) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1216847) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1225067) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1225067) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1233287) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1233287) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1241507) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1241507) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1249727) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1249727) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1257947) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1257947) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1266167) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1266167) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1274387) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1274387) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1282607) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1282607) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1290827) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1290827) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1299047) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1299047) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1307267) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1307267) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1315487) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1315487) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1323707) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1323707) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1331927) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1331927) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1340147) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1340147) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1348367) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1348367) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1356587) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1356587) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1364807) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1364807) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1373027) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1373027) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1381247) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1381247) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1389467) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1389467) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1397687) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1397687) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1405907) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1405907) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1414127) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1414127) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1422347) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1422347) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1430567) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1430567) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1438787) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1438787) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1447007) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1447007) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1455227) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1455227) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1463447) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1463447) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1471667) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1471667) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1479887) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1479887) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1488107) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1488107) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1496327) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1496327) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1504547) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1504547) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1512767) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1512767) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1520987) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1520987) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1529207) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1529207) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1537427) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1537427) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1545647) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1545647) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1553867) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1553867) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1562087) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1562087) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1570307) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1570307) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1578527) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1578527) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1586747) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1586747) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1594967) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1594967) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1603187) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1603187) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1611407) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1611407) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1619627) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1619627) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1627847) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1627847) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1636067) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1636067) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1644287) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1644287) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1652507) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1652507) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1660727) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1660727) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1668947) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1668947) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1677167) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1677167) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1685387) IR_TX_AIR: Comando: DESLIGAR[0m
+[0;32mI (1685387) IR_TX_AIR: Transmitindo 100 símbolos...[0m
+[0;33mW (1693607) IR_TX_AIR: Comando: LIGAR[0m
+[0;32mI (1693607) IR_TX_AIR: Transmitindo 100 símbolos...[0m

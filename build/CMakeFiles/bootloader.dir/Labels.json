@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/arthur/2025.2/instrumenta\u00e7\u00e3o/ir_air/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

@@ -1,0 +1,2 @@
+source /home/arthur/2025.2/instrumentação/ir_air/build/bootloader/gdbinit/symbols
+source /home/arthur/2025.2/instrumentação/ir_air/build/bootloader/gdbinit/connect

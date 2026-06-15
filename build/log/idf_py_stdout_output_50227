@@ -1,0 +1,1666 @@
+Command: /home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/arthur/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/arthur/2025.2/instrumentação/ir_air/build/ir_air.elf /home/arthur/2025.2/instrumentação/ir_air/build/bootloader/bootloader.elf -m '/home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/arthur/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0'
+arly entropy source...
+[0;32mI (177) cpu_start: Multic�ets Jul 29 2019 12:21:46[0m
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.0-dev-2873-g51d5e8fd08 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Jan 20 2026 15:39:34[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a910h ( 43280) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=0001a938 vaddr=3ffb0000 size=02628h (  9768) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=0001cf68 vaddr=40080000 size=030b0h ( 12464) load[0m
+[0;32mI (114) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=139ech ( 80364) map[0m
+[0;32mI (145) esp_image: segment 4: paddr=00033a14 vaddr=400830b0 size=08148h ( 33096) load[0m
+[0;32mI (159) esp_image: segment 5: paddr=0003bb64 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (165) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (165) boot: Disabling RNG early entropy source...[0m
+[0;32mI (177) cpu_start: Multicore app[0m
+[0;32mI (185) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (186) cpu_start: Pro cpu start user code[0m
+[0;32mI (186) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (187) app_init: Application information:[0m
+[0;32mI (191) app_init: Project name:     ir_air[0m
+[0;32mI (195) app_init: App version:      e1d4b95-dirty[0m
+[0;32mI (199) app_init: Compile time:     Jan 20 2026 15:39:40[0m
+[0;32mI (205) app_init: ELF file SHA256:  7de42b537...[0m
+[0;32mI (209) app_init: ESP-IDF:          v6.0-dev-2873-g51d5e8fd08[0m
+[0;32mI (214) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (218) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (222) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (226) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (232) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (237) heap_init: At 3FFB6F18 len 000290E8 (164 KiB): DRAM[0m
+[0;32mI (243) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (248) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (254) heap_init: At 4008B1F8 len 00014E08 (83 KiB): IRAM[0m
+[0;32mI (261) spi_flash: detected chip: generic[0m
+[0;32mI (262) spi_flash: flash io: dio[0m
+[0;33mW (265) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (279) main_task: Started on CPU0[0m
+[0;32mI (289) main_task: Calling app_main()[0m
+[0;32mI (289) IR_RX_RTOS: Task de processamento pronta.[0m
+[0;32mI (289) IR_RX_RTOS: Aperte POWER uma vez para APRENDER; depois aperte novamente para DETECTAR.[0m
+[0;32mI (289) IR_RX_RTOS: Task de captura iniciada.[0m
+[0;32mI (299) IR_RX_RTOS: Pronto. Aponte o controle para o receptor e aperte POWER.[0m
+[0;32mI (299) main_task: Returned from app_main()[0m
+[1;31mE (349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (1149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (1149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (1349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (1349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (1549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (1549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (1749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (1749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (1949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (1949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (2149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (2149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (2349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (2349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (2549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (2549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (2749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (2749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (2949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (2949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (3149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (3149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (3349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (3349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (3549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (3549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (3749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (3749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (3949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (3949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (4149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (4149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (4349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (4349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (4549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (4549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (4749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (4749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (4949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (4949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (5149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (5149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (5349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (5349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (5549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (5549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (5749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (5749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (5949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (5949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (6149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (6149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (6349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (6349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (6549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (6549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (6749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (6749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (6949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (6949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (7149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (7149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (7349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (7349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (7549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (7549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (7749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (7749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (7949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (7949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (8149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (8149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (8349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (8349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (8549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (8549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (8749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (8749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (8949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (8949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (9149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (9149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (9349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (9349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (9549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (9549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (9749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (9749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (9949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (9949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (10149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (10149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (10349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (10349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (10549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (10549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (10749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (10749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (10949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (10949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (11149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (11149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (11349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (11349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (11549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (11549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (11749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (11749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (11949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (11949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (12149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (12149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (12349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (12349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (12549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (12549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (12749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (12749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (12949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (12949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (13149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (13149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (13349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (13349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (13549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (13549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (13749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (13749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (13949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (13949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (14149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (14149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (14349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (14349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (14549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (14549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (14749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (14749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (14949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (14949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (15149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (15149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (15349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (15349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (15549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (15549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (15749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (15749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (15949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (15949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (16149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (16149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (16349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (16349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (16549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (16549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (16749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (16749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (16949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (16949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (17149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (17149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (17349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (17349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (17549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (17549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (17749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (17749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (17949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (17949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (18149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (18149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (18349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (18349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (18549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (18549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (18749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (18749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (18949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (18949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (19149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (19149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (19349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (19349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (19549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (19549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (19749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (19749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (19949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (19949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (20149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (20149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (20349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (20349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (20549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (20549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (20749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (20749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (20949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (20949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (21149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (21149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (21349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (21349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (21549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (21549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (21749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (21749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (21949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (21949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (22149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (22149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (22349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (22349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (22549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (22549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (22749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (22749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (22949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (22949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (23149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (23149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (23349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (23349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (23549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (23549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (23749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (23749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (23949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (23949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (24149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (24149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (24349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (24349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (24549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (24549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (24749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (24749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (24949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (24949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (25149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (25149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (25349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (25349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (25549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (25549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (25749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (25749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (25949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (25949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (26149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (26149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (26349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (26349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (26549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (26549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (26749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (26749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (26949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (26949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (27149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (27149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (27349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (27349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (27549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (27549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (27749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (27749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (27949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (27949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (28149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (28149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (28349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (28349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (28549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (28549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (28749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (28749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (28949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (28949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (29149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (29149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (29349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (29349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (29549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (29549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (29749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (29749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (29949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (29949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (30149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (30149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (30349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (30349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (30549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (30549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (30749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (30749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (30949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (30949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (31149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (31149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (31349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (31349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (31549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (31549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (31749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (31749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (31949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (31949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (32149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (32149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (32349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (32349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (32549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (32549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (32749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (32749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (32949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (32949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (33149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (33149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (33349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (33349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (33549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (33549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (33749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (33749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (33949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (33949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (34149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (34149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (34349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (34349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (34549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (34549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (34749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (34749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (34949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (34949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (35149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (35149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (35349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (35349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (35549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (35549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (35749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (35749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (35949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (35949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (36149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (36149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (36349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (36349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (36549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (36549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (36749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (36749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (36949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (36949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (37149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (37149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (37349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (37349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (37549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (37549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (37749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (37749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (37949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (37949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (38149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (38149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (38349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (38349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (38549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (38549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (38749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (38749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (38949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (38949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (39149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (39149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (39349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (39349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (39549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (39549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (39749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (39749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (39949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (39949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (40149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (40149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (40349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (40349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (40549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (40549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (40749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (40749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (40949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (40949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (41149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (41149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (41349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (41349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (41549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (41549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (41749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (41749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (41949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (41949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (42149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (42149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (42349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (42349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (42549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (42549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (42749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (42749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (42949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (42949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (43149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (43149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (43349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (43349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (43549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (43549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (43749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (43749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (43949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (43949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (44149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (44149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (44349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (44349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (44549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (44549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (44749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (44749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (44949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (44949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (45149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (45149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (45349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (45349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (45549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (45549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (45749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (45749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (45949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (45949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (46149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (46149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (46349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (46349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (46549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (46549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (46749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (46749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (46949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (46949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (47149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (47149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (47349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (47349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (47549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (47549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (47749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (47749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (47949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (47949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (48149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (48149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (48349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (48349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (48549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (48549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (48749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (48749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (48949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (48949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (49149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (49149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (49349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (49349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (49549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (49549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (49749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (49749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (49949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (49949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (50149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (50149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (50349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (50349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (50549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (50549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (50749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (50749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (50949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (50949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (51149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (51149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (51349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (51349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (51549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (51549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (51749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (51749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (51949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (51949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (52149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (52149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (52349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (52349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (52549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (52549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (52749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (52749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (52949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (52949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (53149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (53149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (53349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (53349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (53549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (53549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (53749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (53749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (53949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (53949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (54149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (54149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (54349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (54349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (54549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (54549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (54749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (54749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (54949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (54949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (55149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (55149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (55349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (55349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (55549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (55549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (55749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (55749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (55949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (55949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (56149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (56149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (56349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (56349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (56549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (56549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (56749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (56749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (56949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (56949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (57149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (57149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (57349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (57349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (57549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (57549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (57749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (57749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (57949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (57949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (58149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (58149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (58349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (58349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (58549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (58549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (58749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (58749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (58949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (58949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (59149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (59149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (59349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (59349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (59549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (59549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (59749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (59749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (59949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (59949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (60149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (60149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (60349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (60349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (60549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (60549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (60749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (60749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (60949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (60949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (61149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (61149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (61349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (61349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (61549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (61549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (61749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (61749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (61949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (61949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (62149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (62149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (62349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (62349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (62549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (62549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (62749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (62749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (62949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (62949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (63149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (63149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (63349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (63349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (63549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (63549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (63749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (63749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (63949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (63949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (64149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (64149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (64349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (64349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (64549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (64549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (64749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (64749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (64949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (64949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (65149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (65149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (65349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (65349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (65549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (65549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (65749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (65749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (65949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (65949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (66149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (66149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (66349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (66349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (66549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (66549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (66749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (66749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (66949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (66949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (67149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (67149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (67349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (67349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (67549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (67549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (67749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (67749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (67949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (67949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (68149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (68149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (68349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (68349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (68549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (68549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (68749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (68749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (68949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (68949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (69149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (69149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (69349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (69349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (69549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (69549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (69749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (69749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (69949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (69949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (70149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (70149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (70349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (70349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (70549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (70549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (70749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (70749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (70949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (70949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (71149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (71149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (71349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (71349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (71549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (71549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (71749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (71749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (71949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (71949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (72149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (72149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (72349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (72349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (72549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (72549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (72749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (72749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (72949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (72949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (73149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (73149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (73349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (73349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (73549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (73549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (73749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (73749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (73949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (73949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (74149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (74149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (74349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (74349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (74549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (74549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (74749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (74749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (74949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (74949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (75149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (75149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (75349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (75349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (75549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (75549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (75749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (75749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (75949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (75949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (76149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (76149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (76349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (76349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (76549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (76549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (76749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (76749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (76949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (76949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (77149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (77149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (77349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (77349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (77549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (77549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (77749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (77749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (77949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (77949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (78149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (78149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (78349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (78349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (78549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (78549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (78749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (78749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (78949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (78949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (79149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (79149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (79349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (79349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (79549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (79549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (79749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (79749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (79949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (79949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (80149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (80149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (80349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (80349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (80549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (80549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (80749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (80749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (80949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (80949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (81149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (81149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (81349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (81349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (81549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (81549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (81749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (81749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (81949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (81949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (82149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (82149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (82349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (82349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (82549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (82549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (82749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (82749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (82949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (82949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (83149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (83149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (83349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (83349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (83549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (83549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (83749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (83749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (83949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (83949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (84149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (84149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (84349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (84349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (84549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (84549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (84749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (84749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (84949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (84949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (85149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (85149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (85349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (85349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (85549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (85549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (85749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (85749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (85949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (85949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (86149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (86149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (86349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (86349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (86549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (86549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (86749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (86749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (86949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (86949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (87149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (87149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (87349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (87349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (87549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (87549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (87749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (87749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (87949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (87949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (88149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (88149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (88349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (88349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (88549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (88549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (88749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (88749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (88949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (88949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (89149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (89149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (89349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (89349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (89549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (89549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (89749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (89749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (89949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (89949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (90149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (90149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (90349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (90349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (90549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (90549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (90749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (90749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (90949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (90949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (91149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (91149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (91349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (91349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (91549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (91549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (91749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (91749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (91949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (91949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (92149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (92149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (92349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (92349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (92549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (92549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (92749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (92749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (92949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (92949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (93149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (93149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (93349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (93349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (93549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (93549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (93749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (93749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (93949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (93949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (94149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (94149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (94349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (94349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (94549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (94549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (94749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (94749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (94949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (94949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (95149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (95149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (95349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (95349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (95549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (95549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (95749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (95749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (95949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (95949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (96149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (96149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (96349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (96349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (96549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (96549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (96749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (96749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (96949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (96949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (97149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (97149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (97349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (97349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (97549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (97549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (97749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (97749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (97949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (97949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (98149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (98149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (98349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (98349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (98549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (98549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (98749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (98749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (98949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (98949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (99149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (99149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (99349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (99349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (99549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (99549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (99749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (99749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (99949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (99949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (100149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (100149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (100349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (100349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (100549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (100549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (100749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (100749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (100949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (100949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (101149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (101149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (101349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (101349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (101549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (101549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (101749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (101749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (101949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (101949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (102149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (102149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (102349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (102349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (102549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (102549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (102749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (102749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (102949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (102949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (103149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (103149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (103349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (103349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (103549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (103549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (103749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (103749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (103949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (103949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (104149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (104149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (104349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (104349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (104549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (104549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (104749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (104749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (104949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (104949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (105149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (105149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (105349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (105349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (105549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (105549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (105749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (105749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (105949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (105949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (106149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (106149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (106349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (106349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (106549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (106549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (106749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (106749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (106949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (106949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (107149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (107149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (107349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (107349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (107549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (107549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (107749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (107749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (107949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (107949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (108149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (108149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (108349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (108349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (108549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (108549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (108749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (108749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (108949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (108949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (109149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (109149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (109349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (109349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (109549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (109549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (109749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (109749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (109949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (109949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (110149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (110149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (110349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (110349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (110549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (110549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (110749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (110749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (110949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (110949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (111149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (111149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (111349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (111349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (111549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (111549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (111749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (111749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (111949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (111949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (112149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (112149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (112349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (112349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (112549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (112549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (112749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (112749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (112949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (112949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (113149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (113149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (113349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (113349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (113549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (113549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (113749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (113749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (113949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (113949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (114149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (114149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (114349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (114349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (114549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (114549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (114749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (114749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (114949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (114949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (115149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (115149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (115349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (115349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (115549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (115549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (115749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (115749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (115949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (115949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (116149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (116149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (116349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (116349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (116549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (116549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (116749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (116749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (116949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (116949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (117149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (117149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (117349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (117349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (117549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (117549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (117749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (117749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (117949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (117949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (118149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (118149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (118349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (118349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (118549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (118549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (118749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (118749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (118949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (118949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (119149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (119149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (119349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (119349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (119549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (119549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (119749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (119749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (119949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (119949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (120149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (120149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (120349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (120349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (120549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (120549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (120749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (120749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (120949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (120949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (121149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (121149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (121349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (121349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (121549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (121549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (121749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (121749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (121949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (121949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (122149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (122149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (122349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (122349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (122549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (122549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (122749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (122749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (122949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (122949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (123149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (123149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (123349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (123349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (123549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (123549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (123749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (123749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (123949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (123949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (124149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (124149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (124349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (124349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (124549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (124549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (124749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (124749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (124949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (124949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (125149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (125149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (125349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (125349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (125549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (125549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (125749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (125749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (125949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (125949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (126149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (126149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (126349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (126349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (126549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (126549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (126749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (126749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (126949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (126949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (127149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (127149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (127349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (127349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (127549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (127549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (127749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (127749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (127949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (127949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (128149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (128149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (128349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (128349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (128549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (128549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (128749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (128749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (128949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (128949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (129149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (129149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (129349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (129349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (129549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (129549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (129749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (129749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (129949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (129949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (130149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (130149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (130349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (130349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (130549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (130549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (130749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (130749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (130949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (130949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (131149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (131149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (131349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (131349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (131549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (131549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (131749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (131749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (131949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (131949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (132149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (132149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (132349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (132349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (132549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (132549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (132749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (132749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (132949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (132949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (133149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (133149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (133349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (133349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (133549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (133549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (133749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (133749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (133949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (133949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (134149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (134149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (134349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (134349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (134549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (134549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (134749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (134749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (134949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (134949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (135149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (135149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (135349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (135349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (135549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (135549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (135749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (135749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (135949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (135949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (136149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (136149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (136349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (136349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (136549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (136549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (136749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (136749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (136949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (136949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (137149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (137149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (137349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (137349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (137549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (137549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (137749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (137749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (137949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (137949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (138149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (138149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (138349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (138349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (138549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (138549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (138749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (138749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (138949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (138949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (139149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (139149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (139349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (139349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (139549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (139549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (139749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (139749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (139949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (139949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (140149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (140149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (140349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (140349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (140549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (140549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (140749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (140749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (140949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (140949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (141149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (141149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (141349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (141349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (141549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (141549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (141749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (141749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (141949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (141949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (142149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (142149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (142349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (142349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (142549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (142549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (142749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (142749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (142949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (142949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (143149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (143149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (143349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (143349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (143549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (143549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (143749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (143749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (143949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (143949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (144149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (144149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (144349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (144349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (144549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (144549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (144749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (144749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (144949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (144949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (145149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (145149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (145349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (145349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (145549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (145549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (145749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (145749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (145949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (145949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (146149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (146149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (146349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (146349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (146549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (146549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (146749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (146749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (146949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (146949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (147149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (147149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (147349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (147349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (147549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (147549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (147749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (147749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (147949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (147949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (148149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (148149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (148349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (148349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (148549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (148549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (148749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (148749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (148949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (148949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (149149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (149149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (149349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (149349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (149549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (149549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (149749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (149749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (149949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (149949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (150149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (150149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (150349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (150349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (150549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (150549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (150749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (150749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (150949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (150949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (151149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (151149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (151349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (151349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (151549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (151549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (151749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (151749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (151949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (151949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (152149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (152149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (152349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (152349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (152549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (152549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (152749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (152749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (152949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (152949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (153149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (153149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (153349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (153349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (153549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (153549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (153749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (153749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (153949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (153949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (154149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (154149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (154349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (154349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (154549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (154549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (154749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (154749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (154949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (154949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (155149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (155149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (155349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (155349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (155549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (155549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (155749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (155749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (155949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (155949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (156149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (156149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (156349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (156349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (156549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (156549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (156749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (156749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (156949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (156949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (157149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (157149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (157349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (157349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (157549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (157549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (157749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (157749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (157949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (157949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (158149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (158149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (158349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (158349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (158549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (158549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (158749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (158749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (158949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (158949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (159149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (159149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (159349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (159349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (159549) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (159549) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (159749) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (159749) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (159949) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (159949) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (160149) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (160149) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m
+[1;31mE (160349) rmt: rmt_receive(401): channel not in enable state[0m
+[1;31mE (160349) IR_RX_RTOS: rmt_receive falhou: ESP_ERR_INVALID_STATE[0m

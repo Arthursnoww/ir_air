@@ -1,0 +1,28 @@
+Command: ninja all
+[1/15] Linking C static library esp-idf/mqtt/libmqtt.a
+[2/15] Linking C static library esp-idf/esp_local_ctrl/libesp_local_ctrl.a
+[3/15] Linking C static library esp-idf/json/libjson.a
+[4/15] Linking C static library esp-idf/spiffs/libspiffs.a
+[5/15] Linking C static library esp-idf/fatfs/libfatfs.a
+[6/15] Performing build step for 'bootloader'
+[1/1] cd /home/arthur/2025.2/instrumentação/ir_air/build/bootloader && /home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/arthur/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/arthur/2025.2/instrumentação/ir_air/build/bootloader/bootloader.bin
+Bootloader binary size 0x66b0 bytes. 0x950 bytes (8%) free.
+[7/15] No install step for 'bootloader'
+[8/15] Completed 'bootloader'
+[9/15] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ir_air.c.obj
+/home/arthur/2025.2/instrumentação/ir_air/main/ir_air.c: In function 'app_main':
+/home/arthur/2025.2/instrumentação/ir_air/main/ir_air.c:88:34: warning: unused variable 'rx_data' [-Wunused-variable]
+   88 |         rmt_rx_done_event_data_t rx_data;
+      |                                  ^~~~~~~
+[10/15] Linking C static library esp-idf/main/libmain.a
+[11/15] Generating esp-idf/esp_system/ld/sections.ld
+[12/15] Building C object CMakeFiles/ir_air.elf.dir/project_elf_src_esp32.c.obj
+[13/15] Linking CXX executable ir_air.elf
+[14/15] Generating binary image from built executable
+esptool v5.1.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Generated /home/arthur/2025.2/instrumentação/ir_air/build/ir_air.bin
+[15/15] cd /home/arthur/2025.2/instrumentação/ir_air/build && /home/arthur/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/arthur/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/arthur/2025.2/instrumentação/ir_air/build/partition_table/partition-table.bin /home/arthur/2025.2/instrumentação/ir_air/build/ir_air.bin
+ir_air.bin binary size 0x2b5f0 bytes. Smallest app partition is 0x100000 bytes. 0xd4a10 bytes (83%) free.
